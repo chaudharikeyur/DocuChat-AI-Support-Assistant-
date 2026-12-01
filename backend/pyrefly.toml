@@ -1,0 +1,8 @@
+project-includes = ["."]
+search-path = ["."]
+python-interpreter-path = "C:/Python314/python.exe"
+site-packages-path = [
+  "C:/Users/hp/AppData/Roaming/Python/Python314/site-packages",
+  "C:/Python314/Lib/site-packages",
+]
+ignore-missing-imports = ["pypdf", "google.*"]
